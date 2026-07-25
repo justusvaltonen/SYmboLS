@@ -8,6 +8,7 @@ Custom emoji, bitmap art, NFT experiments, and hidden-in-plain-sight symbolism.
 - **Bitmap** – Low-resolution raster art, pixel sprites, and tile-based visuals.
 - **NFT** – Mintable artwork experiments (metadata, provenance, on-chain readiness).
 - **Hidden-in-plain-sight** – Steganography, Easter eggs, and camouflaged symbolism embedded in everyday media.
+- **Symbol** – Found symbolism in mundane objects; turning the ordinary into the extraordinary.
 
 ## Getting Started
 
@@ -37,6 +38,7 @@ SYmboLS/
 ├── bitmap/         # Bitmap art and pixel sprites
 ├── nft/            # NFT metadata minting scripts
 ├── hidden/         # Steganography and hidden content tools
+├── symbol/         # Found-symbolism and easter-egg tools
 └── scripts/        # Utility and automation scripts
 ```
 
